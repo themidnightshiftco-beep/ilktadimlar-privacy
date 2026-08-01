@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gizlilik Politikası - İlk Tadımlar</title>
+<style>
+    :root {
+        --bg: #0A0A0A;
+        --surface: #1A1A1A;
+        --text-primary: rgba(255, 255, 255, 0.87);
+        --text-secondary: rgba(255, 255, 255, 0.60);
+        --accent: #10B981;
+        --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: var(--bg);
+        color: var(--text-primary);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+    }
+
+    .container {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 2.5rem 1.5rem 4rem;
+    }
+
+    header {
+        margin-bottom: 2rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        margin: 0 0 0.5rem;
+        letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        margin: 0;
+    }
+
+    .updated {
+        display: inline-block;
+        margin-top: 0.75rem;
+        font-size: 0.8rem;
+        color: var(--accent);
+        background: rgba(16, 185, 129, 0.1);
+        border: 1px solid rgba(16, 185, 129, 0.25);
+        padding: 0.3rem 0.75rem;
+        border-radius: 9999px;
+    }
+
+    section {
+        margin-bottom: 2rem;
+    }
+
+    h2 {
+        font-size: 1.15rem;
+        font-weight: 600;
+        margin: 0 0 0.75rem;
+        color: var(--text-primary);
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    h2::before {
+        content: "";
+        width: 4px;
+        height: 1.1rem;
+        background-color: var(--accent);
+        border-radius: 2px;
+        display: inline-block;
+    }
+
+    p {
+        color: var(--text-secondary);
+        margin: 0 0 0.75rem;
+        font-size: 0.95rem;
+    }
+
+    ul {
+        margin: 0 0 0.75rem;
+        padding-left: 1.25rem;
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+    }
+
+    li {
+        margin-bottom: 0.4rem;
+    }
+
+    strong {
+        color: var(--text-primary);
+        font-weight: 600;
+    }
+
+    .card {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1rem;
+        padding: 1.25rem 1.5rem;
+    }
+
+    .highlight {
+        background: rgba(16, 185, 129, 0.06);
+        border: 1px solid rgba(16, 185, 129, 0.2);
+        border-radius: 0.75rem;
+        padding: 1rem 1.25rem;
+        font-size: 0.95rem;
+        color: var(--text-primary);
+    }
+
+    .contact-email {
+        color: var(--accent);
+        font-weight: 600;
+    }
+
+    footer {
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+        color: var(--text-secondary);
+        font-size: 0.8rem;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>Gizlilik Politikası</h1>
+        <p class="subtitle">İlk Tadımlar (Bebek Yemek Takibi)</p>
+        <span class="updated">Son güncelleme: 1 Ağustos 2026</span>
+    </header>
+
+    <section class="highlight">
+        <strong>Özet:</strong> İlk Tadımlar uygulaması, girdiğiniz tüm verileri yalnızca kendi cihazınızda saklar. Hiçbir veri herhangi bir sunucuya veya üçüncü tarafa gönderilmez.
+    </section>
+
+    <section>
+        <h2>Uygulama Hakkında</h2>
+        <p>
+            <strong>İlk Tadımlar</strong>, bebeğinizin tanıştığı yiyecekleri, tepkilerini (sevdi / sevmedi / alerji) ve tanıtım tarihlerini takip etmenize yardımcı olan bir mobil uygulamadır.
+        </p>
+        <p>Geliştirici: <strong>Ömer Yavuz</strong></p>
+    </section>
+
+    <section>
+        <h2>Hangi Veriler Toplanıyor ve Nerede Saklanıyor?</h2>
+        <p>Uygulama içinde girdiğiniz aşağıdaki bilgiler <strong>yalnızca kendi cihazınızın yerel deposunda (localStorage)</strong> tutulur:</p>
+        <ul>
+            <li>Bebek profili bilgileri (isim, doğum tarihi vb.)</li>
+            <li>Denenen yiyecekler ve bunlara ait tarihler</li>
+            <li>Yiyecek tepkileri (sevdi / sevmedi / alerji durumları)</li>
+            <li>Eklediğiniz notlar</li>
+            <li>Alerjen tanıtım takibi bilgileri</li>
+        </ul>
+        <p>Bu veriler <strong>hiçbir sunucuya aktarılmaz, hiçbir üçüncü tarafla paylaşılmaz.</strong> Uygulama, çevrimdışı çalışacak şekilde tasarlanmıştır ve bir arka uç (backend) sunucusuna veri göndermez.</p>
+    </section>
+
+    <section>
+        <h2>Fotoğraf / Galeri Erişimi</h2>
+        <p>
+            Bebek profiline fotoğraf eklemek istediğinizde, uygulama izninizle cihazınızın fotoğraf galerisine erişim ister. Seçtiğiniz fotoğraf da yalnızca cihazınızda saklanır; hiçbir sunucuya yüklenmez veya paylaşılmaz.
+        </p>
+    </section>
+
+    <section>
+        <h2>Bildirim İzni</h2>
+        <p>
+            Uygulama, hatırlatıcı özelliğini kullanabilmeniz için bildirim gönderme izni ister. Bu bildirimler tamamen cihazınız üzerinde, yerel olarak (local notification) zamanlanır ve gösterilir. Bildirimlerin planlanması veya gösterilmesi için hiçbir veri dış bir sunucuya gönderilmez.
+        </p>
+    </section>
+
+    <section>
+        <h2>Reklam ve Analitik</h2>
+        <p>
+            Uygulama <strong>reklam içermez</strong> ve kullanıcı davranışını izleyen herhangi bir <strong>üçüncü taraf analitik veya takip yazılımı kullanmaz</strong>.
+        </p>
+    </section>
+
+    <section>
+        <h2>Verilerin Silinmesi</h2>
+        <p>
+            Tüm veriler cihazınızda saklandığı için, uygulamayı cihazınızdan sildiğinizde ilgili tüm veriler de kalıcı olarak silinir. Uygulama dışında herhangi bir yerde (sunucu, bulut vb.) yedek veya kopya tutulmaz.
+        </p>
+    </section>
+
+    <section>
+        <h2>Politikadaki Değişiklikler</h2>
+        <p>
+            Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişiklikler bu sayfada yayınlanacak ve sayfanın üst kısmındaki "Son güncelleme" tarihi buna göre revize edilecektir.
+        </p>
+    </section>
+
+    <section>
+        <h2>İletişim</h2>
+        <div class="card">
+            <p style="margin-bottom: 0;">
+                Gizlilik politikası hakkında sorularınız için bize ulaşabilirsiniz:<br>
+                <span class="contact-email">[EMAIL_ADRESİ]</span>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 İlk Tadımlar — Ömer Yavuz
+    </footer>
+
+</div>
+</body>
+</html>
