@@ -1,0 +1,1 @@
+# ilktadimlar-privacy
